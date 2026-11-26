@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<style>
+        .container {
+            width: 400px;
+            margin: 50px auto;
+            padding: 25px;
+            border: 2px solid black;
+            border-radius: 10px;
+            background-color: white;
+            text-align: center;
+        }
+
+      
+    </style>
+
+<body style="background-color: aqua; font-family: sans-serif;">
+    <div class="container">
+
+    <form id="registrationForm" style="text-align: center;">
+
+        <h2 style="text-align: center; font-size: 40px; color:blue">
+            Registration Form
+        </h2>
+
+        <h3>Please fill up the following requirements:</h3>
+        <br>
+
+       
+        <label>First name:</label>
+        <input type="text" name="FirstName" placeholder="Enter First Name" required>
+        <br><br>
+
+        <label>Last name:</label>
+        <input type="text" name="LastName" placeholder="Enter Last Name" required>
+        <br><br>
+
+        <label>Age:</label>
+        <input type="text" name="Age" placeholder="Enter Age">
+        <br><br>
+
+        <label>Username:</label>
+        <input type="text" name="Username"
+               placeholder="Enter Username"
+               minlength="5" maxlength="12" required>
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" id="password" name="Password" placeholder="Enter your Password" minlength="8" maxlength="16" required>
+        <br><br>
+
+        <label>Confirm Password:</label>
+        <input type="password" id="confirmPassword" name="ConfirmPassword" placeholder="Confirm your Password" minlength="8" maxlength="16" required>
+        <br><br>
+
+        <label>Email Address:</label>
+        <input type="email" name="Email" placeholder="Enter your Email">
+        <br><br>
+
+        <label>Mobile Number:</label>
+        <input type="text" name="MobileNumber" placeholder="Enter Mobile Number" inputmode="numeric" pattern="[0-9]+">
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <br><br>
+
+        <label>Language Spoken:</label>
+        <br>
+        <input type="checkbox" name="language" value="Cebuano"> Cebuano
+        <input type="checkbox" name="language" value="Tagalog"> Tagalog
+        <input type="checkbox" name="language" value="English"> English
+        <input type="checkbox" name="language" value="Others"> Others
+        <br><br>
+
+        <label>Religion:</label>
+        <select name="Religion">
+            <option value="">Select Religion</option>
+            <option value="Roman Catholic">Roman Catholic</option>
+            <option value="Islam">Islam</option>
+            <option value="Buddhism">Buddhism</option>
+            <option value="Christian">Christian</option>
+            <option value="Others">Others</option>
+        </select>
+        <br><br>
+
+        <label>Address:</label>
+        <br>
+        <textarea name="Address" rows="4" cols="30" placeholder="Enter your complete address"></textarea>
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="Birthdate">
+        <br><br>
+
+        <label>Upload Resume or Display Picture:</label>
+        <input type="file" name="File" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png">
+        <br><br>
+
+        <input type="checkbox" required> I agree to the following terms and Conditions
+        <br><br>
+
+        <button type="submit">SUBMIT</button>
+
+    </form>
+    </div>
+
+</body>
+</html>
